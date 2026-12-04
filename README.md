@@ -1,103 +1,75 @@
-👋 Olá! Eu sou Gabriel Barreto
-
-AI Builder | Desenvolvedor Python | Inteligência Artificial e Automação
-
-Sou profissional de tecnologia, Técnico em Informática pelo IFBA e graduando em Análise e Desenvolvimento de Sistemas pela UNIP.
-
-Atuo como Instrutor Técnico na MC Educação Profissional, conectando programação, inteligência artificial e educação para desenvolver soluções tecnológicas e resolver problemas reais.
-
-Tenho interesse em construir aplicações inteligentes, integrar modelos de IA e automatizar processos por meio de tecnologias modernas.
-
-- 🎓 Graduando em Análise e Desenvolvimento de Sistemas — UNIP
-- 💻 Técnico em Informática pelo IFBA
-- 👨‍🏫 Instrutor Técnico — MC Educação Profissional
-- 🤖 Foco em Python, Inteligência Artificial Generativa e APIs
-- 🚀 Interesse em Machine Learning, automação e engenharia de software
-
----
-
-🚀 Projeto em destaque
-
-🛡️ HateOff — Inteligência Artificial no combate ao racismo
-
-Projeto desenvolvido como Trabalho de Conclusão de Curso (TCC) no IFBA — Campus Jacobina.
-
-O HateOff é uma solução tecnológica voltada à identificação de discursos racistas no Twitter. A aplicação utiliza técnicas de Processamento de Linguagem Natural (NLP) e Machine Learning para analisar textos e auxiliar na identificação de conteúdos potencialmente ofensivos.
-
-A solução integra uma extensão para navegadores baseados em Chromium com uma API REST desenvolvida em Python.
-
-Principais funcionalidades e características:
-
-- 🔎 Análise de textos publicados no Twitter.
-- 🧠 Classificação de conteúdo utilizando Naive Bayes.
-- 📝 Processamento de linguagem natural com NLTK.
-- ⚙️ API REST desenvolvida com Flask.
-- 🌐 Extensão para navegadores Chromium.
-- 📊 Base de dados com 875 tweets.
-- 📈 Acurácia experimental de aproximadamente 72% no conjunto de teste.
-
-Tecnologias utilizadas:
-
-"Python" "Flask" "NLTK" "Scikit-learn" "JavaScript" "HTML5" "CSS3" "Machine Learning"
-
-🔗 "Acessar repositório do HateOff" (https://github.com/devgabrielbarreto/hateoff)
-
-📄 "Conhecer o artigo do projeto" (https://github.com/devgabrielbarreto/hateoff/blob/main/docs/artigo-tcc.pdf)
+<div align="center">
+  <h1>Olá, eu sou o Gabriel Barreto 👋</h1>
+  <p>
+    <strong>Análise de Dados • Business Intelligence • IA Aplicada • Instrutor de Tecnologia</strong>
+  </p>
+  <p>
+    <a href="https://www.linkedin.com/in/gabrielbarretodev" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://github.com/devgabrielbarreto" target="_blank">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
+</div>
 
 ---
 
-🛠️ Tecnologias e ferramentas
+### 👨‍💻 Sobre mim
 
-Linguagens de programação
+Estudante de **Análise e Desenvolvimento de Sistemas (UNIP)**, técnico em Informática pelo **IFBA** e instrutor/autor de materiais didáticos na **MC Educação Profissional**. Atuo na interseção entre **Análise de Dados, Business Intelligence, Inteligência Artificial Aplicada e Engenharia de Software**, transformando dados e infraestrutura em soluções práticas e acessíveis.
 
-<div align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</div>Inteligência Artificial e dados
+---
 
-<div align="left">
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-</div>Ferramentas de desenvolvimento
+### 🚀 Projetos em Destaque
 
-<div align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</div>---
+| Projeto | Descrição | Principais Tecnologias |
+| :--- | :--- | :--- |
+| **[Conecta+](https://github.com/devgabrielbarreto/conecta-mais-infraestrutura)** | Infraestrutura de rede corporativa segmentada (4 VLANs, ROAS e QoS), Kit de Acessibilidade Aberta (KAA) de baixo custo e governança LGPD. | `Cisco Packet Tracer` `VLAN` `Linux` `IoT` `LGPD` |
+| **[FilaZero](https://github.com/devgabrielbarreto/filazero)** | Sistema de gestão de filas clínicas e persistência de agendamentos desenvolvido em C integrado a banco de dados relacional. | `C` `SQL Server` `ODBC` |
+| **[HateOff](https://github.com/devgabrielbarreto/hateoff)** | Extensão open-source para Chromium integrada a uma API REST com classificador Naive Bayes para detecção de racismo em português. | `Python` `Flask` `Scikit-learn` `NLTK` `JavaScript` |
+| **[Trilha Python Essencial](https://github.com/devgabrielbarreto/trilha-python-essencial)** | Materiais didáticos, slides e códigos práticos do minicurso comunitário de capacitação em Python em parceria com o Fundo Social de Valinhos. | `Python` `Educação` `Lógica de Programação` |
 
-📊 Estatísticas do GitHub
+---
+
+### 🛠️ Stack Tecnológica
+
+**Dados, BI & Inteligência Artificial**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+</p>
+
+**Bancos de Dados, Back-end & Ferramentas**
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+---
+
+### 📊 Linguagens Mais Utilizadas
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=devgabrielbarreto&show_icons=true&theme=tokyonight&include_all_commits=true&hide_rank=true" alt="Estatísticas do GitHub" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devgabrielbarreto&layout=compact&langs_count=8&theme=tokyonight" alt="Linguagens mais utilizadas" />
-</div>---
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devgabrielbarreto&layout=compact&theme=tokyonight&hide_border=false" alt="Most Used Languages" />
+</div>
 
-🐍 Minhas contribuições
+---
+
+### 🟡 Minhas Contribuições
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devgabrielbarreto/devgabrielbarreto/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devgabrielbarreto/devgabrielbarreto/output/github-contribution-grid-snake.svg">
-    <img alt="Animação Snake das contribuições do GitHub" src="https://raw.githubusercontent.com/devgabrielbarreto/devgabrielbarreto/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devgabrielbarreto/devgabrielbarreto/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devgabrielbarreto/devgabrielbarreto/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/devgabrielbarreto/devgabrielbarreto/output/pacman-contribution-graph.svg" />
   </picture>
-</div>---
-
-📫 Vamos nos conectar?
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/gabrielbarretodev/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:barretog761@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</div>---
-
-<div align="center">
-  <i>Transformando ideias em soluções através da tecnologia.</i>
 </div>
