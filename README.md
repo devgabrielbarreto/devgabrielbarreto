@@ -59,7 +59,8 @@ Estudante de **Análise e Desenvolvimento de Sistemas (UNIP)**, técnico em Info
 ### 📊 Linguagens Mais Utilizadas
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devgabrielbarreto&layout=compact&theme=tokyonight&hide_border=false" alt="Most Used Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=devgabrielbarreto&theme=tokyonight" alt="Linguagens por Repositório" />
+
 </div>
 
 ---
